@@ -67,50 +67,8 @@
 - Works across multiple devices
 - AsyncStream for SwiftUI integration
 
-### ✅ Security Rules & Explanation 
-```json
-{
-  "rules": {
-    "favorites": {
-      "$uid": {
-        ".read": "auth != null && auth.uid == $uid",
-        ".write": "auth != null && auth.uid == $uid"
-      }
-    }
-  }
-}
 
-
-WeatherApp/
-├── App/
-│   └── WeatherApp.swift          # Firebase configuration
-├── Models/
-│   ├── WeatherResponse.swift     # API weather data
-│   ├── ForecastResponse.swift    # API forecast data
-│   ├── CitySearchResponse.swift  # API city search
-│   └── FavoriteCity.swift        # Firebase model  NEW
-├── Services/
-│   ├── WeatherService.swift      # Open-Meteo API
-│   ├── CacheService.swift        # UserDefaults
-│   ├── LocationService.swift     # CoreLocation
-│   └── Firebase/                 #  NEW
-│       ├── AuthService.swift     # Firebase Auth
-│       └── FirebaseDatabaseService.swift  # Realtime DB
-├── ViewModels/
-│   ├── WeatherViewModel.swift    # Weather logic
-│   └── FavoritesViewModel.swift  # Favorites logic  NEW
-└── Views/
-    ├── MainWeatherView.swift     # Main screen
-    ├── SearchView.swift          # City search
-    ├── ForecastView.swift        # Forecast display
-    ├── WeatherCardView.swift     # Weather card
-    ├── FavoritesView.swift       # Favorites list  NEW
-    └── Components/
-        ├── LoadingView.swift
-        ├── ErrorView.swift
-        └── OfflineBanner.swift
-
-APIs & Services
+### APIs & Services
 1. Open-Meteo API (Weather Data)
 URL: https://open-meteo.com
 Cost: FREE (no API key required)
@@ -123,7 +81,7 @@ Firebase Authentication - Anonymous auth
 Realtime Database - Favorites storage & sync
 
 
-How to Run
+### How to Run
 Prerequisites
 Xcode 16.0+
 iOS 17.0+ Simulator or Device
