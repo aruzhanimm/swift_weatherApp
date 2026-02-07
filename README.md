@@ -103,12 +103,18 @@ Drag into Xcode project root
 
 Step 3: Configure Firebase Rules
 In Firebase Console → Realtime Database → Rules:
+
 {
   "rules": {
+  
     "favorites": {
+    
       "$uid": {
+      
         ".read": "auth != null && auth.uid == $uid",
+        
         ".write": "auth != null && auth.uid == $uid"
+        
       }
     }
   }
