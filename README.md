@@ -1,9 +1,9 @@
-# WeatherApp - Assignment 7 & 8
+# WeatherApp 
 
 **Native Mobile Development (NMR 2215)**  
 **Platform:** iOS (Swift + SwiftUI)  
 
-##  Assignment 7 - Data & Networking
+## Data & Networking
 ### ✅ Core Functionality 
 - Search cities with autocomplete (debounced 500ms)
 - Current weather: temperature, condition, humidity, wind, feels-like
@@ -34,7 +34,7 @@
 - Pull-to-refresh
 - High contrast text
 
-## 🔥 Assignment 8 - Firebase & App Integration 
+## Firebase & App Integration 
 
 ### ✅ Firebase Setup & Configuration 
 - Firebase project created
